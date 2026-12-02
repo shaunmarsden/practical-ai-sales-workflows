@@ -1,6 +1,6 @@
 # 📄 Recipe: Build a Business Case
 
-One job, one page, with the prompt on it. Nothing else in the repository is required to use this.
+Copy the [prompt below](#paste-this-into-your-ai-tool) into your AI chat, then add your notes. No setup needed.
 
 ## Helps with
 
@@ -8,13 +8,14 @@ Turning what you learned on a call into a business case for the decision maker w
 
 ## You need
 
-- The call transcript or discovery notes
-- Any draft you want checked
-- Commercial details already agreed (pricing tier, start date, named contact)
+- The call transcript or discovery notes you're allowed to share
+- Who will read the case, if you know
+- Any commercial details already shared with the prospect, and which terms they actually agreed
+- Your existing draft, if you want it checked
 
 ## You'll get
 
-A business case in prose, under headings, with:
+A draft business case in prose, under headings, with:
 
 - A personalised title
 - Examples taken from the call itself
@@ -94,31 +95,38 @@ Then paste your own notes underneath it. Everything the prompt needs is listed u
 
 <!-- prompts:end -->
 
-## Open
+## See What the Tests Found
 
-**[Skill](../.agents/skills/build-business-case/SKILL.md)**  
-Also: [Audit checklist](../.agents/skills/build-business-case/references/audit-checklist.md) · [Hartwell example](../examples/hartwell-business-case-output.md) · [Bramfield example](../examples/bramfield-business-case-output.md) · [Harder test: a pre-pilot projection](../examples/aldercroft-business-case-output.md)
+These are saved drafts from fictional tests, not examples to send as written.
+
+- [Hartwell draft](../examples/hartwell-business-case-output.md): [which pilot claims went beyond the notes](../evaluations/hartwell-business-case-review.md).
+- [Bramfield draft](../examples/bramfield-business-case-output.md): [how it handled conditional pricing and pending checks](../evaluations/bramfield-business-case-review.md).
+- [Aldercroft draft](../examples/aldercroft-business-case-output.md): [why the projected saving needed a closer look](../evaluations/aldercroft-business-case-review.md).
+
+Those drafts used the longer skill. The [separate review of the pasteable prompt](../evaluations/aldercroft-business-case-prompt-review.md) covers an earlier version. The [later test of the calculation rule](../evaluations/business-case-prompt-second-line-test.md) explains what changed and what that test can show.
 
 ## The AI cannot decide
 
 - Which commercial figures your business will stand by
 - Whether the risk or data section is accurate for this prospect's systems
-- Who will read it, if not the prospect
+- Who will read it when the notes don't say
 
 ## You must check
 
-- Every figure, quote, date or commitment is real, not invented
-- The examples are specific to this call and wouldn't fit any prospect
-- Nothing reads as a promised result
+- Every figure, quote, date and commitment matches the source. Leave gaps marked as unknown.
+- Any pricing conditions and pending checks are still visible.
+- The risk and data section matches what the prospect said about their systems.
+- The examples use the prospect's own situation, and any estimates stay separate from measured results.
+- Nothing reads as a promised result.
 
 ## Then
 
-Check every commercial figure and the risk section, then send it and update the CRM yourself. Nothing is sent without your approval.
+Use the [business case audit checklist](../.agents/skills/build-business-case/references/audit-checklist.md) before you decide whether to share the draft or update the CRM. You do both yourself.
 
 ---
 
-For the fuller method, the rules for sorting evidence and more worked tests, including one built only on projections made before a pilot rather than measured results, open the [skill](../.agents/skills/build-business-case/SKILL.md).
+For the fuller method, open the [Build a Business Case skill](../.agents/skills/build-business-case/SKILL.md).
 
 ---
 
-**Tried this recipe?** [Give quick private feedback](https://docs.google.com/forms/d/e/1FAIpQLSdBC8yOUiylKemlvzrZc2FJ9QD0Pjz592ebPaItAubBRwCUbA/viewform) or [share public feedback](https://github.com/shaunmarsden/practical-ai-sales-workflows/discussions/new?category=feedback). It takes about two minutes. Please do not include customer, employer or confidential information.
+**Tried this recipe?** [Give quick private feedback](https://docs.google.com/forms/d/e/1FAIpQLSdBC8yOUiylKemlvzrZc2FJ9QD0Pjz592ebPaItAubBRwCUbA/viewform) or [share public feedback](https://github.com/shaunmarsden/practical-ai-sales-workflows/discussions/new?category=feedback). Please do not include customer, employer or confidential information.
