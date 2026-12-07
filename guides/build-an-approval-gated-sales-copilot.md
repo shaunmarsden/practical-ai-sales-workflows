@@ -4,6 +4,8 @@ A sales copilot helps when one request needs more than one source or workflow. I
 
 The key word is **prepare**. The copilot can gather, compare, route and draft. A person still approves customer messages, CRM changes, meeting changes and commercial decisions.
 
+**Try it without connecting anything.** Copy the instructions from the [copilot template](../templates/approval-gated-sales-copilot-template.md) into a fresh AI chat. Add the [fictional source pack](../examples/fictional-sales-copilot-source-pack.md) and ask "What should I do next?" This lets you try the method with pasted evidence. It doesn't test live connectors or their permissions.
+
 This guide follows the method behind my private sales copilot. I use it in live work, though that's my own report. The public version leaves out its private instructions, connected records and employer-specific process. The [sanitised internal-use finding](../evaluations/sales-copilot-internal-use-finding.md) sets out what the evidence does and doesn't cover.
 
 [Composing Longer Workflows](composing-longer-workflows.md) sets out the rules a more joined-up tool should follow. This copilot is a first step towards them. It keeps a manual route, keeps judgement apart from mechanics, and puts every outside action behind approval.
@@ -14,9 +16,9 @@ This guide follows the method behind my private sales copilot. I use it in live 
 | --- | --- |
 | What is it? | A layer that picks and coordinates single-job sales workflows |
 | What does it read? | Only the approved evidence the request needs |
-| What does it produce? | A decision, prepared output, proposed action and the gaps in the evidence |
-| What can it change by itself? | Nothing external by default |
-| What keeps it safe? | Evidence labels, narrow routing, points where it stops, and approval before any action |
+| What does it produce? | A recommended next step, draft or proposed change, with gaps in the evidence |
+| What may it change without approval? | Nothing outside the chat. Check the tool's actual permissions separately. |
+| What reduces risk? | Clear evidence labels, narrow searches, rules for when to stop, and approval before outside action |
 | Where is the reusable version? | [Approval-Gated Sales Copilot Template](../templates/approval-gated-sales-copilot-template.md) |
 
 ## Prompt, Skill, Workflow or Agent?
@@ -57,7 +59,7 @@ A connector makes records quicker to fetch. It doesn't make them true. The calen
 
 ## Start With Five Clear Modes
 
-A useful copilot doesn't need dozens of commands. Five cover most of the work:
+The template starts with five kinds of request:
 
 1. "Sales brief" returns no more than three priorities, each backed by current evidence.
 2. "What should I do next?" returns one action, why it matters and what can be prepared now.
@@ -158,7 +160,7 @@ Start with the [fictional source pack](../examples/fictional-sales-copilot-sourc
 
 ## What This Does Not Prove
 
-One fictional run shows the method can produce a useful result under those conditions. My own report of internal use shows a private version is in use. A [sanitised live-run finding](../evaluations/sales-copilot-live-run-finding.md) shows the public method handled one real request safely. It put a fixed commitment first, kept retrieval narrow and flagged an unclear identity rather than guessing.
+The scored fictional example shows what the method produced in one scenario. I also report using a private version in my own work. In the [write-up of one live request](../evaluations/sales-copilot-live-run-finding.md), I used the public method to put a fixed commitment first, look only at relevant records and flag an unclear identity. No external action was taken. That run did not test whether the connected tools would block an unapproved write.
 
 None of this proves it's reliable, that it saves measured time, or that anyone else has taken it up successfully.
 
