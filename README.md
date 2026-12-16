@@ -34,7 +34,7 @@ These are practical workflows for everyday sales jobs. Pick a problem, see what 
 
 **🎯 Know the sales problem you want help with?** Go to [Choose a Sales Problem](#-choose-a-sales-problem) below. It has six: prospecting, call prep, follow-up, business case, objections and pipeline review. Or [browse all seventeen](recipes/README.md) for chasing, handover, a lost-opportunity review and more. Not sure which fits, or two sound alike? Describe your situation in plain English and the [workflow router](guides/workflow-router.md) sends you to the right one. Rather start from your job title? [Choose your route by role](guides/role-based-routes.md) instead.
 
-**🧪 Want to see it work before you read anything else?** [Watch a recorded run &rarr;](https://shaunmarsden.github.io/practical-ai-sales-workflows/). It replays the skill turning the fictional Hartwell transcript into evidence-labelled output and traces every line back to where it came from. It doesn't make a live AI call. Then check the [scores](evaluations/sales-ai-output-rubric.md) and the [cross-model comparison](evaluations/cross-model-post-call-comparison.md) rather than taking the demo's word for it.
+**🧪 Want to see it work first?** [Watch the Hartwell demo &rarr;](https://shaunmarsden.github.io/practical-ai-sales-workflows/). It shows a shortened version of a fictional call and separates facts from estimates and open questions. There's no live AI call. [Read the full review](evaluations/hartwell-post-call-review.md) or [compare three models on the same call](evaluations/cross-model-post-call-comparison.md).
 
 When one setup prompt is no longer enough, [Get More From Your AI](guides/get-more-from-your-ai.md) covers projects and knowledge bases, turning prompts you repeat into skills, and connecting real tools like a CRM or a transcription app.
 
@@ -106,13 +106,13 @@ Feedback should lead somewhere you can see. I keep a public [visitor feedback lo
 
 The [methodology](METHODOLOGY.md) explains the full approach, and [responsible use](RESPONSIBLE-USE.md) sets out what data stays out of a public project. [Contributing](CONTRIBUTING.md) says when a workflow or skill counts as complete.
 
-New to using AI at work? Start with [getting started with AI](guides/getting-started-with-ai.md). Every draft here follows the [writing style guide](guides/writing-style-and-formatting.md) for tone and formatting.
+New to using AI at work? Start with [getting started with AI](guides/getting-started-with-ai.md). For tone and formatting, I use the [writing style guide](guides/writing-style-and-formatting.md).
 
 ## 🔬 What Has Actually Been Tested
 
 Available doesn't mean proven. The [evidence-status matrix](EVIDENCE-STATUS.md) shows which of the seventeen jobs has a workflow, a reusable skill, a fictional test, evidence from real sales work or use by someone else.
 
-The biggest gap: nobody has used the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdBC8yOUiylKemlvzrZc2FJ9QD0Pjz592ebPaItAubBRwCUbA/viewform) or [Discussions](https://github.com/shaunmarsden/practical-ai-sales-workflows/discussions) yet. One line from someone who tried one workflow counts, however short.
+I haven't logged an independent test yet. If you try a workflow, tell me where you got stuck using the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdBC8yOUiylKemlvzrZc2FJ9QD0Pjz592ebPaItAubBRwCUbA/viewform) or [Discussions](https://github.com/shaunmarsden/practical-ai-sales-workflows/discussions). One line is enough.
 
 Got 15 minutes to disagree with me? [Score one output yourself](evaluations/score-this-yourself.md). Every score here is mine. One score from someone else would be the most useful thing anyone could add.
 
@@ -124,9 +124,9 @@ The Hartwell example follows one fictional sales call through to the finished fo
 
 **[Read the transcript](examples/hartwell-post-call-transcript.md)** → **[See the finished output](examples/hartwell-post-call-output.md)** → **[Read the review](evaluations/hartwell-post-call-review.md)**
 
-You can also score your own result with the [sales AI output rubric](evaluations/sales-ai-output-rubric.md), and [log the time you save](guides/measure-time-and-quality.md) rather than assuming a workflow helps because it reads well.
+You can also score your own result with the [sales AI output rubric](evaluations/sales-ai-output-rubric.md), and [check whether it saves you time](guides/measure-time-and-quality.md) rather than assuming a workflow helps because it reads well.
 
-**Wondering which AI mistakes are worth guarding against?** [Which AI Mistakes Actually Get Through](guides/which-ai-mistakes-get-through.md) lists real faults found in the scored runs, sorted by whether a careful reader would have noticed. The ones that are easy to laugh at cost nothing. An invented pronoun used four times, once inside a Confirmed Evidence section, is the expensive kind.
+**Wondering which AI mistakes are worth guarding against?** [Which AI Mistakes Actually Get Through](guides/which-ai-mistakes-get-through.md) lists real faults found in the scored runs, sorted by whether a careful reader would have noticed.
 
 Does the model matter? [See the same test run in Claude, ChatGPT and Gemini with no other context](evaluations/cross-model-post-call-comparison.md), scored the same way.
 
