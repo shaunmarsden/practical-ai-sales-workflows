@@ -13,7 +13,7 @@ Before any run, record SHA-256 hashes of:
 - The current skill, output contract, checklist, and the public portions of the Calderwood and Wrenmoor cases used in the first test.
 - The Larkspur negative-control case and its answer key from the first test.
 - Candidate V1, reconstructed as the current skill followed by the unchanged output contract and checklist.
-- Candidate V2 in [the frozen candidate file](fixtures/identify-buyer-indecision-standalone-candidate-v2.md).
+- Candidate V2 in [the frozen candidate file](../.agents/skills/identify-buyer-indecision/standalone-candidate-v2.md).
 
 Do not include the answer keys in runner conversations. Do not change the live skill, linked files, cases, historical outputs, or evaluations during this test.
 
@@ -33,7 +33,7 @@ Reuse the public portions of the Calderwood and Wrenmoor cases, and the Larkspur
 
 ## Scoring
 
-Use the unchanged [Sales AI Output Rubric](../sales-ai-output-rubric.md) and automatic-failure rules. Score the ten categories independently from 1 to 5. Record short, evidence-based reasons for each score.
+Use the unchanged [Sales AI Output Rubric](sales-ai-output-rubric.md) and automatic-failure rules. Score the ten categories independently from 1 to 5. Record short, evidence-based reasons for each score.
 
 In addition to the rubric, record these two pre-registered checks for each output:
 
