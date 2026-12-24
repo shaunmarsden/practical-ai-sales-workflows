@@ -15,6 +15,27 @@ These are practical workflows for everyday sales jobs. Pick a problem, see what 
 
 **Not sure where to begin?** [Find the starting point that sounds most like you](guides/where-to-start.md). You can start from scratch, see a finished example or go straight to a sales problem. You don't need any technical knowledge.
 
+## See what you get
+
+An 18 minute fictional call goes in. This is part of what comes out, ready for you to check.
+
+| Owner | Action | Timing |
+| --- | --- | --- |
+| Shaun | Send a short outline of the test | Later the day of the call |
+| Shaun | Send times for a 30 minute review | Later the day of the call |
+| Alex | Send an anonymised transcript, if approved internally | Thursday afternoon |
+| Alex | Check whether the recording tool gives full transcripts | Not agreed |
+
+It also says what it doesn't know:
+
+- No meeting time has been confirmed
+- The 15 to 30 minutes of admin per call is Alex's guess, not a measurement
+- Fiona may see the result later, but hasn't agreed to take part
+
+Nothing gets sent or added to the CRM without a person checking it.
+
+[Read the transcript](examples/hartwell-post-call-transcript.md) · [See the full output](examples/hartwell-post-call-output.md) · [Read the review](evaluations/hartwell-post-call-review.md)
+
 ## 📑 Contents
 
 - [Three Ways to Start](#-three-ways-to-start)
